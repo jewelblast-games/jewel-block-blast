@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.jewelblast_games.twa",
+    "sha256_cert_fingerprints": ["9C:DD:23:08:A4:F6:A9:80:DE:EA:79:79:81:0E:E7:41:14:ED:95:71:31:9F:4E:99:7A:11:18:C8:15:33:7E:AF"]
+  }
+}]
