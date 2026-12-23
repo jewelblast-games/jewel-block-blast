@@ -1,7 +1,7 @@
 {
   "name": "Jewel Block Blast",
   "short_name": "Jewel Blast",
-  "description": "Addictive 8x8 jewel block puzzle game with multiple themes and daily rewards.",
+  "description": "8x8 Jewel Block Puzzle Game",
   "start_url": "/jewel-block-blast/",
   "scope": "/jewel-block-blast/",
   "display": "standalone",
@@ -12,8 +12,8 @@
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/jpeg",
+      "purpose": "any"
     }
   ]
 }
